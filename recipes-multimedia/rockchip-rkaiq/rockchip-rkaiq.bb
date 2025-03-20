@@ -13,7 +13,6 @@ RDEPENDS:${PN}-server = "${PN}"
 
 PACKAGE_ARCH = "${MACHINE_ARCH}"
 
-inherit local-git
 
 SRCREV = "be96b36bab4c3533f7cd011385539b565578ab8b"
 SRC_URI = " \

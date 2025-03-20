@@ -11,7 +11,6 @@ DEPENDS = "libdrm"
 
 PACKAGE_ARCH = "${MACHINE_ARCH}"
 
-inherit local-git
 
 SRC_URI = " \
 	git://github.com/JeffyCN/mirrors.git;protocol=https;branch=linux-rga-im2d; \

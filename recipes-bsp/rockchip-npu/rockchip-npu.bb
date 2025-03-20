@@ -9,8 +9,6 @@ LIC_FILES_CHKSUM = "file://${RKBASE}/licenses/LICENSE.rockchip;md5=d63890e209bf0
 
 RDEPENDS:${PN} = "bash"
 
-inherit local-git
-
 SRC_URI = " \
 	git://github.com/JeffyCN/mirrors.git;protocol=https;branch=rknpu-fw; \
 	file://rockchip-npu.sh \

@@ -8,7 +8,6 @@ LIC_FILES_CHKSUM = " \
 	file://LICENSES/Apache-2.0;md5=7f43e699e0a26fae98c2938092f008d2 \
 	file://LICENSES/MIT;md5=e8f57dd048e186199433be2c41bd3d6d"
 
-inherit local-git
 
 SRCREV = "0de995aa8b98f0be666af18a0e0bb9dcec462039"
 SRC_URI = "git://github.com/JeffyCN/mirrors.git;protocol=https;nobranch=1;branch=mpp-dev-2023_04_19;"
