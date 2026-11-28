@@ -63,6 +63,7 @@ export RK_ROOTFS_TYPE ?= "ext4"
 
 IMAGE_FSTYPES:append = " ${RK_ROOTFS_TYPE} wic"
 WKS_FILE ?= "generic-gptdisk.wks.in"
+IMAGE_CLASSES:append = " rockchip-wks-fixup"
 
 # Some partitons, e.g. trust, are allowed to be optional.
 do_fixup_wks[depends] += " \
@@ -70,6 +71,9 @@ do_fixup_wks[depends] += " \
 	virtual/bootloader:do_deploy \
 "
 do_fixup_wks() {
+	if [ -n "${RK_WKS_SOURCE}" ]; then
+		install -m 0644 "${RK_WKS_SOURCE}" "${WKS_FULL_PATH}"
+	fi
 	[ -f "${WKS_FULL_PATH}" ] || return
 
 	IMAGES=$(grep -o "[^=]*\.img" "${WKS_FULL_PATH}")
